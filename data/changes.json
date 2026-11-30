@@ -3554,6 +3554,22 @@
       "old_value": "Ab Montag, 2. November 2026 , beginnt im Bezirk Lichtenberg die neue Beratungs- und Ausschreibungsrunde für den Fonds Kulturförderung Lichtenberg (KFL)/Kulturförderung Lichtenberg-Hohenschönhausen (KFL-HSH) . Der Fonds bietet die Möglichkeit, eine Förderung für Projekte zu beantragen, die im Zeitraum von voraussichtlich Mitte April bis Dezember 2027 stattfinden, im Bezirk Lichtenberg umgesetzt werden. Die Frist für die Einreichung der vollständigen Antragsunterlagen endet am 25. November 2026, 2",
       "new_value": null,
       "url": "https://www.berlin.de/ba-lichtenberg/auf-einen-blick/freizeit/kultur/kulturfoerderung/artikel.1545688.php"
+    },
+    {
+      "opportunity_id": "ncaf-9092672819010f98925b",
+      "at": "2026-11-30T21:28:22.394729+00:00",
+      "field": "status",
+      "old_value": "needs_review",
+      "new_value": "closed",
+      "url": "https://www.ncafroc.org.tw/founding_detail.html?sid=75"
+    },
+    {
+      "opportunity_id": "culture-moves-europe-843b8ec3159e57d620bf-394e2ce4",
+      "at": "2026-11-30T21:28:22.394729+00:00",
+      "field": "status",
+      "old_value": "open",
+      "new_value": "needs_review",
+      "url": "https://culture.ec.europa.eu/it/culture-moves-europe/call-for-individual-mobility"
     }
   ]
 }
