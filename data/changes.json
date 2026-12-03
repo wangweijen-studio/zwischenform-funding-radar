@@ -3586,6 +3586,232 @@
       "old_value": "needs_review",
       "new_value": "open",
       "url": "https://culture.ec.europa.eu/it/culture-moves-europe/call-for-individual-mobility"
+    },
+    {
+      "opportunity_id": "ba-charlottenburg-wilmersdorf-a500b629242734b4a313",
+      "at": "2026-12-03T10:18:51.305298+00:00",
+      "field": "deadline",
+      "old_value": "2025-12-15",
+      "new_value": "2027-01-31",
+      "url": "https://www.berlin.de/ba-charlottenburg-wilmersdorf/verwaltung/aemter/weiterbildung-und-kultur/kunst-und-kultur/kulturfoerderung/kulturbeirat/"
+    },
+    {
+      "opportunity_id": "ba-charlottenburg-wilmersdorf-a500b629242734b4a313",
+      "at": "2026-12-03T10:18:51.305298+00:00",
+      "field": "status",
+      "old_value": "closed",
+      "new_value": "needs_review",
+      "url": "https://www.berlin.de/ba-charlottenburg-wilmersdorf/verwaltung/aemter/weiterbildung-und-kultur/kunst-und-kultur/kulturfoerderung/kulturbeirat/"
+    },
+    {
+      "opportunity_id": "arcus-funded-air-26c9f253f6f5f588fc39",
+      "at": "2026-12-03T10:18:51.305298+00:00",
+      "field": "support",
+      "old_value": {
+        "stipend": "受資助 Artist-in-Residence 方案有生活費；官網 2024 數字不能當作本期額度",
+        "artist_fee": null,
+        "production": "受資助方案提供製作費，現期額度待確認",
+        "accommodation": "受資助方案提供住宿",
+        "studio": "受資助方案提供私人工作室",
+        "travel": null
+      },
+      "new_value": {
+        "stipend": "受資助 Artist-in-Residence 方案有生活費；官網 2024 數字不能當作本期額度",
+        "artist_fee": null,
+        "production": "受資助方案提供製作費，現期額度待確認",
+        "accommodation": null,
+        "studio": null,
+        "travel": null
+      },
+      "url": "https://www.arcus-project.com/en/residence-program/artist-in-residence-program/"
+    },
+    {
+      "opportunity_id": "arcus-funded-air-26c9f253f6f5f588fc39",
+      "at": "2026-12-03T10:18:51.305298+00:00",
+      "field": "residency_policy",
+      "old_value": {
+        "version": 1,
+        "region": "outside_europe",
+        "country_code": "JP",
+        "checked_at": "2026-12-02T05:50:59.434195+00:00",
+        "components": {
+          "stipend": {
+            "status": "confirmed",
+            "text": "受資助 Artist-in-Residence 方案有生活費；官網 2024 數字不能當作本期額度",
+            "url": "https://www.arcus-project.com/en/residence-program/artist-in-residence-program/",
+            "verified_at": "2026-12-02T05:50:59.434195+00:00"
+          },
+          "artist_fee": {
+            "status": "needs_review",
+            "text": "官方未明確核實",
+            "url": "https://www.arcus-project.com/en/residence-program/artist-in-residence-program/",
+            "verified_at": null
+          },
+          "accommodation": {
+            "status": "confirmed",
+            "text": "受資助方案提供住宿",
+            "url": "https://www.arcus-project.com/en/residence-program/artist-in-residence-program/",
+            "verified_at": "2026-12-02T05:50:59.434195+00:00"
+          },
+          "studio": {
+            "status": "confirmed",
+            "text": "受資助方案提供私人工作室",
+            "url": "https://www.arcus-project.com/en/residence-program/artist-in-residence-program/",
+            "verified_at": "2026-12-02T05:50:59.434195+00:00"
+          },
+          "production": {
+            "status": "confirmed",
+            "text": "受資助方案提供製作費，現期額度待確認",
+            "url": "https://www.arcus-project.com/en/residence-program/artist-in-residence-program/",
+            "verified_at": "2026-12-02T05:50:59.434195+00:00"
+          },
+          "airfare": {
+            "status": "needs_review",
+            "text": "官方未明確核實",
+            "url": "https://www.arcus-project.com/en/residence-program/artist-in-residence-program/",
+            "verified_at": null
+          },
+          "visa": {
+            "status": "needs_review",
+            "text": "官方未明確核實",
+            "url": "https://www.arcus-project.com/en/residence-program/artist-in-residence-program/",
+            "verified_at": null
+          },
+          "other_transport": {
+            "status": "confirmed",
+            "text": "受資助方案有交通支持；來回機票、上限與柏林出發未核實",
+            "url": "https://www.arcus-project.com/en/residence-program/artist-in-residence-program/",
+            "verified_at": "2026-12-02T05:50:59.434195+00:00"
+          }
+        },
+        "eligibility": {
+          "nationality": {
+            "status": "needs_review",
+            "text": "官方未明確核實",
+            "url": "https://www.arcus-project.com/en/residence-program/artist-in-residence-program/",
+            "verified_at": null
+          },
+          "residence": {
+            "status": "needs_review",
+            "text": "官方未明確核實",
+            "url": "https://www.arcus-project.com/en/residence-program/artist-in-residence-program/",
+            "verified_at": null
+          },
+          "departure": {
+            "status": "needs_review",
+            "text": "官方未明確核實",
+            "url": "https://www.arcus-project.com/en/residence-program/artist-in-residence-program/",
+            "verified_at": null
+          }
+        },
+        "airfare": {
+          "coverage": "unknown",
+          "mode": "unknown",
+          "origin_rule": "unknown",
+          "berlin_eligible": false,
+          "cap": null,
+          "currency": null,
+          "conditions": "柏林／德國出發、來回範圍與報銷額度待主辦確認",
+          "possible_shortfall": "待確認；沒有即時柏林來回票價證據，不估算差額",
+          "url": "https://www.arcus-project.com/en/residence-program/artist-in-residence-program/",
+          "verified_at": null
+        },
+        "funding_level": "partial",
+        "full_cost_coverage_verified": false,
+        "other_eligibility": "本筆是受資助 Artist-in-Residence，不能套用目前另行開放且自費的 ARCUS Research。"
+      },
+      "new_value": {
+        "version": 1,
+        "region": "outside_europe",
+        "country_code": "JP",
+        "checked_at": "2026-12-03T10:18:51.305298+00:00",
+        "components": {
+          "stipend": {
+            "status": "confirmed",
+            "text": "受資助 Artist-in-Residence 方案有生活費；官網 2024 數字不能當作本期額度",
+            "url": "https://www.arcus-project.com/en/residence-program/artist-in-residence-program/",
+            "verified_at": "2026-12-03T10:18:51.305298+00:00"
+          },
+          "artist_fee": {
+            "status": "needs_review",
+            "text": "官方未明確核實",
+            "url": "https://www.arcus-project.com/en/residence-program/artist-in-residence-program/",
+            "verified_at": null
+          },
+          "accommodation": {
+            "status": "needs_review",
+            "text": "官方未明確核實",
+            "url": "https://www.arcus-project.com/en/residence-program/artist-in-residence-program/",
+            "verified_at": null
+          },
+          "studio": {
+            "status": "needs_review",
+            "text": "官方未明確核實",
+            "url": "https://www.arcus-project.com/en/residence-program/artist-in-residence-program/",
+            "verified_at": null
+          },
+          "production": {
+            "status": "confirmed",
+            "text": "受資助方案提供製作費，現期額度待確認",
+            "url": "https://www.arcus-project.com/en/residence-program/artist-in-residence-program/",
+            "verified_at": "2026-12-03T10:18:51.305298+00:00"
+          },
+          "airfare": {
+            "status": "needs_review",
+            "text": "官方未明確核實",
+            "url": "https://www.arcus-project.com/en/residence-program/artist-in-residence-program/",
+            "verified_at": null
+          },
+          "visa": {
+            "status": "needs_review",
+            "text": "官方未明確核實",
+            "url": "https://www.arcus-project.com/en/residence-program/artist-in-residence-program/",
+            "verified_at": null
+          },
+          "other_transport": {
+            "status": "needs_review",
+            "text": "官方未明確核實",
+            "url": "https://www.arcus-project.com/en/residence-program/artist-in-residence-program/",
+            "verified_at": null
+          }
+        },
+        "eligibility": {
+          "nationality": {
+            "status": "needs_review",
+            "text": "官方未明確核實",
+            "url": "https://www.arcus-project.com/en/residence-program/artist-in-residence-program/",
+            "verified_at": null
+          },
+          "residence": {
+            "status": "needs_review",
+            "text": "官方未明確核實",
+            "url": "https://www.arcus-project.com/en/residence-program/artist-in-residence-program/",
+            "verified_at": null
+          },
+          "departure": {
+            "status": "needs_review",
+            "text": "官方未明確核實",
+            "url": "https://www.arcus-project.com/en/residence-program/artist-in-residence-program/",
+            "verified_at": null
+          }
+        },
+        "airfare": {
+          "coverage": "unknown",
+          "mode": "unknown",
+          "origin_rule": "unknown",
+          "berlin_eligible": false,
+          "cap": null,
+          "currency": null,
+          "conditions": "柏林／德國出發、來回範圍與報銷額度待主辦確認",
+          "possible_shortfall": "待確認；沒有即時柏林來回票價證據，不估算差額",
+          "url": "https://www.arcus-project.com/en/residence-program/artist-in-residence-program/",
+          "verified_at": null
+        },
+        "funding_level": "partial",
+        "full_cost_coverage_verified": false,
+        "other_eligibility": "本筆是受資助 Artist-in-Residence，不能套用目前另行開放且自費的 ARCUS Research。"
+      },
+      "url": "https://www.arcus-project.com/en/residence-program/artist-in-residence-program/"
     }
   ]
 }
