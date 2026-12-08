@@ -4001,6 +4001,14 @@
         "fetch_status": "failed"
       },
       "url": "https://www.akademie-solitude.de/en/fellowship/solitude-fellowship/"
+    },
+    {
+      "opportunity_id": "culture-moves-europe-843b8ec3159e57d620bf-394e2ce4",
+      "at": "2026-12-08T20:30:20.698456+00:00",
+      "field": "status",
+      "old_value": "open",
+      "new_value": "needs_review",
+      "url": "https://culture.ec.europa.eu/it/culture-moves-europe/call-for-individual-mobility"
     }
   ]
 }
