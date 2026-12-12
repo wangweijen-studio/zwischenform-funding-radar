@@ -4206,6 +4206,14 @@
       "old_value": "needs_review",
       "new_value": "open",
       "url": "https://culture.ec.europa.eu/it/culture-moves-europe/call-for-individual-mobility"
+    },
+    {
+      "opportunity_id": "ncaf-62d56dcbecf811e78edd",
+      "at": "2026-12-12T01:35:01.827158+00:00",
+      "field": "new_announcement",
+      "old_value": null,
+      "new_value": "視覺藝術策展專案",
+      "url": "https://www.ncafroc.org.tw/founding_detail.html?sid=61"
     }
   ]
 }
