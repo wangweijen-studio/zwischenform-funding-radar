@@ -4214,6 +4214,14 @@
       "old_value": null,
       "new_value": "視覺藝術策展專案",
       "url": "https://www.ncafroc.org.tw/founding_detail.html?sid=61"
+    },
+    {
+      "opportunity_id": "ncaf-844e2e7d25194afc1598",
+      "at": "2026-12-16T03:46:02.643938+00:00",
+      "field": "status",
+      "old_value": "upcoming",
+      "new_value": "open",
+      "url": "https://www.ncafroc.org.tw/founding_detail.html?sid=46"
     }
   ]
 }
