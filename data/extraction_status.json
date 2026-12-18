@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-17T15:08:56.999248+00:00",
+  "generated_at": "2026-12-18T15:04:19.777229+00:00",
   "timezone": "Europe/Berlin",
-  "local_date": "2026-12-17",
+  "local_date": "2026-12-18",
   "sources": [
     {
       "source_id": "ncaf",
-      "checked_at": "2026-12-17T15:08:56.999248+00:00",
+      "checked_at": "2026-12-18T15:04:19.777229+00:00",
       "status": "success",
       "programs_discovered": 14,
       "programs_checked": 14,
@@ -17,11 +17,11 @@
       "requests": [
         {
           "url": "https://www.ncafroc.org.tw/founding.aspx",
-          "sha256": "33d34d435779a72c2a296034307abaf010f52dd9eef761d1003b9f0f40930549"
+          "sha256": "4d803eaac96694a7fdd7c8a50038a43a8e96d71585f0451f48f642840e0c82e4"
         },
         {
           "url": "https://www.ncafroc.org.tw/founding_detail.html?sid=46",
-          "sha256": "3240feadf49e7ff798061818c6b93d3648afce24c27671c37e72967a6ee9cd18"
+          "sha256": "9b5ace4769cf4c7b3facd5c2d1e7a09eb0e4e94388eef1a7a7d1e670c545e444"
         },
         {
           "url": "https://www.ncafroc.org.tw/files/fundingCategory/20261125/6041cfaeeedd49c9ab8045f8d5f4d0c9/國際文化交流基準作業說明.pdf",
@@ -29,7 +29,7 @@
         },
         {
           "url": "https://www.ncafroc.org.tw/founding_detail.html?sid=55",
-          "sha256": "174666c521563120844f8bf1f7875f25d7f38bdef2912290619193160769cdd7"
+          "sha256": "f9fc4ad2ba70a7ba469968349766b84fca383243182a82b8961c671084cd0f6f"
         },
         {
           "url": "https://www.ncafroc.org.tw/files/fundingCategory/20261105/a7b88a3225084652b6933138aeddc976/視覺藝術類基準作業說明.pdf",
@@ -37,7 +37,7 @@
         },
         {
           "url": "https://www.ncafroc.org.tw/founding_detail.html?sid=22",
-          "sha256": "af6ae6ff9568fd26a69cb7348b52a7513c08741109492b7125d7ae2c080fc0c4"
+          "sha256": "e510a3b7df5e3f618b9246a3abd0a48bc2379d17e0711af059ea9ca3f0fbdfb5"
         },
         {
           "url": "https://www.ncafroc.org.tw/files/fundingCategory/20261105/d00b1922add54745a91c1c6e68282334/文化資產類基準作業說明.pdf",
@@ -45,11 +45,11 @@
         },
         {
           "url": "https://www.ncafroc.org.tw/founding_detail.html?sid=70",
-          "sha256": "7f61a68d84d0abb89308061c06130868aa1e83b78aefeaf417c5a492a17c3f58"
+          "sha256": "ecbe0cfb47e74c8adcb8fafdb0dd09e8e647e96dd7a5a324e284ab1379f74a94"
         },
         {
           "url": "https://www.ncafroc.org.tw/founding_detail.html?sid=69",
-          "sha256": "f7094bbd3d9cc250e1f5463228e806496947d569a80f5a539847cfba68434cd6"
+          "sha256": "6296bdcdf2e6927d18bc4a742c6136d5896be0421e67bc972c78eebe190da0ec"
         },
         {
           "url": "https://www.ncafroc.org.tw/files/fundingCategory/20261105/7af42a1b7c2d4d2f83a413cdcd41354e/藝文環境與發展類基準作業說明.pdf",
@@ -57,7 +57,7 @@
         },
         {
           "url": "https://www.ncafroc.org.tw/founding_detail.html?sid=59",
-          "sha256": "c4f2e622ab4ce184c3d714a65cd57298758ab3ab2accd4b26407256b147f8153"
+          "sha256": "751aac1e5016a1bddd57452da80b441ad44aacc1913394156541b33251c8d82b"
         },
         {
           "url": "https://www.ncafroc.org.tw/files/fundingCategory/20261105/0080fe204a264e1ca062f7740b5c0d40/多元藝術類基準作業說明.pdf",
@@ -65,52 +65,52 @@
         },
         {
           "url": "https://www.ncafroc.org.tw/founding_detail.html?sid=75",
-          "sha256": "3601d3b3389ef5930e99c75a61e63f3d93921505c465509baf653553672408f2"
+          "sha256": "e9e46617da4e7b698b7edb9db93cf284130de8b535cddad31f6db1459be2d7aa"
         },
         {
           "url": "https://www.ncafroc.org.tw/founding_detail.html?sid=64",
-          "sha256": "2b72f9ce17e7c8e9e91bb9cb68787b22de5efe46cf0f897ad5dbd82465d22e10"
+          "sha256": "19fe74451be028ac7f99f82e3cf2c7ba97b8278e72d7dae0a8b2829d7ac63441"
         },
         {
           "url": "https://www.ncafroc.org.tw/founding_detail.html?sid=51",
-          "sha256": "5c74f0793b0808521a2d73facfdfcd10e5630527a715a671484cf04c43657bde"
+          "sha256": "3f2f8cb6ab28e43bbca6ff390b2422f355a09cb0d2a9b53f97a5ba18e1d84905"
         },
         {
           "url": "https://www.ncafroc.org.tw/founding_detail.html?sid=36",
-          "sha256": "19ddcf5b86474e65ecee7f95ca13ea6c0212ff012d0e1e7c8130304c4ce98a33"
+          "sha256": "056b3449aaa2be21091ee1e45997473f58e5a7433263efeb8161ae8c6155a80c"
         },
         {
           "url": "https://www.ncafroc.org.tw/founding_detail.html?sid=45",
-          "sha256": "a6bf386d9a35e49461f428f6238cf8544914af7e3186196f284599af2d56db36"
+          "sha256": "f383b152f1aee009f89ffdf9340d36499f584fdd85ca33141dd3aff369399630"
         },
         {
           "url": "https://www.ncafroc.org.tw/founding_detail.html?sid=67",
-          "sha256": "8b47dcae1f642596fe2daa2e9cc8aa6698a5816ec47e0e7096ffd454ad84f48c"
+          "sha256": "2796e7d4416839fb773bedfb30b3e9b7b5b2b77d6cdab47a22aa7d78eedee711"
         },
         {
           "url": "https://www.ncafroc.org.tw/founding_detail.html?sid=61",
-          "sha256": "ead322f235db2b6c427f87e1d357f8e00fb98098dea78811ee7b2e017ec92623"
+          "sha256": "97537fdc6bbcaa5e7081d2154c6194e8b01431070431ff72b0a9da952ae372b5"
         },
         {
           "url": "https://www.ncafroc.org.tw/founding_detail.html?sid=47",
-          "sha256": "cd9dc4effffb528e6bc64fcf625cf3a7edb3452888680caf96e5e55e1f5bf88f"
+          "sha256": "4d54801083f1b97a1b0376a2793dd21fc57ddcd45cfaff58a4ab8cd0f77a52a5"
         },
         {
           "url": "https://www.ncafroc.org.tw/news.html?categoryId=002",
-          "sha256": "0b354d345ac1990156c5935ce6762af0759f325eb73e51c59e37a87825ff0a0c"
+          "sha256": "98fc9a6676eeda5538b2d4158cabe2fb5b1e7b8d2acd0a682447a60b1cf3de66"
         },
         {
           "url": "https://www.ncafroc.org.tw/news_detail.html?sid=878",
-          "sha256": "c530639ef392d3091aa272692cc321e905b4fa10f844b321f532e75ec79bab92"
+          "sha256": "71ef9ab8272a2bd7efdffd53adc449c1cdcfe3c23d06fa15a9142d4c785974f0"
         }
       ],
       "news_scope": "官方補助訊息最新一頁；補助廣場全部相關類別",
-      "last_success_at": "2026-12-17T15:08:56.999248+00:00"
+      "last_success_at": "2026-12-18T15:04:19.777229+00:00"
     },
     {
       "source_id": "moc",
       "status": "blocked",
-      "checked_at": "2026-12-17T15:08:56.999248+00:00",
+      "checked_at": "2026-12-18T15:04:19.777229+00:00",
       "last_success_at": null,
       "errors": [
         {
@@ -122,7 +122,7 @@
     {
       "source_id": "taipei",
       "status": "success",
-      "checked_at": "2026-12-17T15:08:56.999248+00:00",
+      "checked_at": "2026-12-18T15:04:19.777229+00:00",
       "errors": [],
       "records": 2,
       "links_discovered": 2,
@@ -131,23 +131,23 @@
       "requests": [
         {
           "url": "https://eculture.gov.taipei/artgrants/zh-tw/news",
-          "sha256": "cbff45d246dc7e5e1c66a9a1470e3684066d349d1991fb13a37ecbb7a2f2448a"
+          "sha256": "f383ebc950e42a11c16ede9d2b6b6bf70a0324ec5212929eb8697715858b2a92"
         },
         {
           "url": "https://eculture.gov.taipei/artgrants/zh-tw",
-          "sha256": "0c1f1c1891b31911dfd9b0ce21608a7e1df1b8397cb7077b06043d472f112949"
+          "sha256": "ca7b75ffb3b26328c66b5931922b7461b079ff8e024e7d36bfa8d180d3ca67f5"
         },
         {
           "url": "https://eculture.gov.taipei/artgrants/zh-tw/news/1092",
-          "sha256": "f118111ceabc192717a644f9e6f58ccc1610269422d5bc9edde6adc091e08350"
+          "sha256": "9362183b98c8fc8173166324b7e5e54676deccf537e084ff331ed174c263f120"
         }
       ],
-      "last_success_at": "2026-12-17T15:08:56.999248+00:00"
+      "last_success_at": "2026-12-18T15:04:19.777229+00:00"
     },
     {
       "source_id": "taichung",
       "status": "failed",
-      "checked_at": "2026-12-17T15:08:56.999248+00:00",
+      "checked_at": "2026-12-18T15:04:19.777229+00:00",
       "last_success_at": "2026-11-16T10:19:26.112159+00:00",
       "errors": [
         {
@@ -159,66 +159,70 @@
     {
       "source_id": "fonds-soziokultur",
       "status": "success",
-      "checked_at": "2026-12-17T15:08:56.999248+00:00",
+      "checked_at": "2026-12-18T15:04:19.777229+00:00",
       "errors": [],
       "records": 1,
       "scope": "一般計畫補助單一官方辦法頁；團體資格與 BKM 共同補助限制已列示",
       "requests": [
         {
           "url": "https://www.fonds-soziokultur.de/de/projektfoerderung/ueberblick",
-          "sha256": "a0a013072b8967d2131f2007804cb39f12eead89fdd413c796ee6b062e7acb1c"
+          "sha256": "fb797393b20ed3df83c324dab7f0afc47545d086335153ddabecfe91b16e8933"
         }
       ],
-      "last_success_at": "2026-12-17T15:08:56.999248+00:00"
+      "last_success_at": "2026-12-18T15:04:19.777229+00:00"
     },
     {
       "source_id": "berlin-kultur",
       "status": "failed",
-      "checked_at": "2026-12-17T15:08:56.999248+00:00",
+      "checked_at": "2026-12-18T15:04:19.777229+00:00",
       "last_success_at": "2026-12-12T01:35:01.827158+00:00",
       "errors": [
         {
           "error": "HTTPError: HTTP Error 403: Forbidden"
         }
       ],
-      "requests": []
+      "requests": [
+        {
+          "url": "https://www.berlin.de/ba-reinickendorf/aktuelles/pressemitteilungen/2026/pressemitteilung.1717204.php",
+          "sha256": "b748f9258ae663ca240611d9f4e05d80ee8a9af20b678cfd671eb0cb060377c1"
+        },
+        {
+          "url": "https://www.berlin.de/ba-tempelhof-schoeneberg/aktuelles/pressemitteilungen/2025/pressemitteilung.1609804.php",
+          "sha256": "76563738de2c58dd16cabb4966766e642c73604a1e54c20b2806ed96df45832b"
+        }
+      ]
     },
     {
       "source_id": "solitude",
       "status": "success",
-      "checked_at": "2026-12-17T15:08:56.999248+00:00",
+      "checked_at": "2026-12-18T15:04:19.777229+00:00",
       "errors": [],
       "records": 1,
       "scope": "Solitude 官方方案頁；核實津貼、工作室與在場要求，不推定徵件日期",
       "requests": [
         {
           "url": "https://www.akademie-solitude.de/en/fellowship/solitude-fellowship/",
-          "sha256": "0ca0b2d0c0e77220f9f6f7e233773a49092142bd6a129ec4092fc27ab68638e0"
+          "sha256": "9f21f026fbdfd7b10c2ae4272e48a6ddef02522081dab7a0a3a2907ebfe7b2c0"
         }
       ],
-      "last_success_at": "2026-12-17T15:08:56.999248+00:00"
+      "last_success_at": "2026-12-18T15:04:19.777229+00:00"
     },
     {
       "source_id": "camargo",
       "status": "failed",
-      "checked_at": "2026-12-17T15:08:56.999248+00:00",
+      "checked_at": "2026-12-18T15:04:19.777229+00:00",
       "last_success_at": "2026-11-09T09:27:52.966778+00:00",
       "errors": [
         {
-          "error": "ValueError: Camargo current fellowship link missing"
+          "error": "URLError: <urlopen error timed out>"
         }
       ],
-      "requests": [
-        {
-          "url": "https://camargofoundation.org/en/residencies/apply",
-          "sha256": "40e6209874c0ad051e71795bfd8b7f686fd969c24d28b6a8040b37ca349658b1"
-        }
-      ]
+      "requests": []
     },
     {
       "source_id": "ba-charlottenburg-wilmersdorf",
       "status": "partial",
-      "checked_at": "2026-12-17T15:08:56.999248+00:00",
+      "checked_at": "2026-12-18T15:04:19.777229+00:00",
       "errors": [
         {
           "url": "https://www.berlin.de/ba-charlottenburg-wilmersdorf/verwaltung/aemter/weiterbildung-und-kultur/kunst-und-kultur/kulturfoerderung/artikel.1015147.php",
@@ -245,7 +249,7 @@
     {
       "source_id": "ba-friedrichshain-kreuzberg",
       "status": "success",
-      "checked_at": "2026-12-17T15:08:56.999248+00:00",
+      "checked_at": "2026-12-18T15:04:19.777229+00:00",
       "errors": [],
       "records": 6,
       "scope": "由區公所官方連結核對的文化補助專用入口，最多2個索引及2個指定方案頁；未完整核實不標開放",
@@ -256,51 +260,60 @@
       "requests": [
         {
           "url": "https://kultur-friedrichshain-kreuzberg.de/foerderung/",
-          "sha256": "bfc3797fd87f4ecb5da4611dfaabe3bd7c8fbe1a20977fc14db6c65849b7a258"
+          "sha256": "0e0dc53514e703f522416a02e43713e78ef026d5609549139e0fe8b5bfa9dfa1"
         },
         {
           "url": "https://kultur-friedrichshain-kreuzberg.de/foerderfonds/projektfonds-kultur-zum-1-mai/",
-          "sha256": "b0359642aa9e23cd395e399338574e75f2438754bff975fb71d8ee504970d4ae"
+          "sha256": "5947b5f2f456c4a1f23275f022a95594a96bdc028b1991822b157ef4be61efc0"
         },
         {
           "url": "https://kultur-friedrichshain-kreuzberg.de/foerderfonds/projektfonds-kulturfoerderung/",
-          "sha256": "b654b214e9af8c558e8482754619e498cdd273284142e80211a669a189b8edad"
+          "sha256": "549c061a0d1f1da6cd497028d5f88b7157dddc808225cb751df5df549d53b6be"
         },
         {
           "url": "https://kultur-friedrichshain-kreuzberg.de/foerderfonds/projektfonds-kulturelle-bildung-foerdersaeule-3/",
-          "sha256": "6c2e0d0cdb7e0f64e1440f8ee98ed08fed71c17bdd55cd7f9da93ca0fb6ff83f"
+          "sha256": "dccb09a394fba113483532c2902d3d9cac28e28547685f8d9df0e691a5a917b4"
         },
         {
           "url": "https://kultur-friedrichshain-kreuzberg.de/foerderfonds/projektfonds-kinder-jugend-und-puppentheater-kia-programm/",
-          "sha256": "f955a1efe2463d498f25a7d41ab0ef6eabae4decf18d99045f4f33b4ede99c7d"
+          "sha256": "794f8e04a47f02baf965d638fa4fde5696ee862f06031dadf79bca99bc85b9ba"
         },
         {
           "url": "https://kultur-friedrichshain-kreuzberg.de/foerderfonds/frixfonds/",
-          "sha256": "3b998a27f0e8ed80f25bef7fb48804188105a27e13399ff753255d4269870545"
+          "sha256": "9147a9d999a041de957baa5550593fba48bddd5a8e7a22c64cb075330ea3b0fd"
         },
         {
           "url": "https://kultur-friedrichshain-kreuzberg.de/foerderfonds/berliner-autorinnenlesefonds/",
-          "sha256": "5ad39c88e36ca89d25d327057f5403db88476c116f5ddf12103157030cd51b88"
+          "sha256": "1b79992dc2132e56a028376d2175e55844d0fda2cbc14cf70342b1622ae45d56"
         }
       ],
-      "last_success_at": "2026-12-17T15:08:56.999248+00:00"
+      "last_success_at": "2026-12-18T15:04:19.777229+00:00"
     },
     {
       "source_id": "ba-lichtenberg",
       "status": "failed",
-      "checked_at": "2026-12-17T15:08:56.999248+00:00",
+      "checked_at": "2026-12-18T15:04:19.777229+00:00",
       "last_success_at": "2026-12-13T23:51:35.669523+00:00",
       "errors": [
         {
           "error": "HTTPError: HTTP Error 403: Forbidden"
         }
       ],
-      "requests": []
+      "requests": [
+        {
+          "url": "https://www.berlin.de/ba-reinickendorf/aktuelles/pressemitteilungen/2026/pressemitteilung.1717204.php",
+          "sha256": "b748f9258ae663ca240611d9f4e05d80ee8a9af20b678cfd671eb0cb060377c1"
+        },
+        {
+          "url": "https://www.berlin.de/ba-tempelhof-schoeneberg/aktuelles/pressemitteilungen/2025/pressemitteilung.1609804.php",
+          "sha256": "76563738de2c58dd16cabb4966766e642c73604a1e54c20b2806ed96df45832b"
+        }
+      ]
     },
     {
       "source_id": "ba-marzahn-hellersdorf",
       "status": "success",
-      "checked_at": "2026-12-17T15:08:56.999248+00:00",
+      "checked_at": "2026-12-18T15:04:19.777229+00:00",
       "errors": [],
       "records": 5,
       "scope": "由區公所官方連結核對的文化補助專用入口，最多2個索引及2個指定方案頁；未完整核實不標開放",
@@ -338,24 +351,33 @@
           "sha256": "17ebe92f9c1707159401feeed714b9fece2a4999ec3a8f45c4631862883b31f9"
         }
       ],
-      "last_success_at": "2026-12-17T15:08:56.999248+00:00"
+      "last_success_at": "2026-12-18T15:04:19.777229+00:00"
     },
     {
       "source_id": "ba-mitte",
       "status": "failed",
-      "checked_at": "2026-12-17T15:08:56.999248+00:00",
+      "checked_at": "2026-12-18T15:04:19.777229+00:00",
       "last_success_at": "2026-12-13T23:51:35.669523+00:00",
       "errors": [
         {
           "error": "HTTPError: HTTP Error 403: Forbidden"
         }
       ],
-      "requests": []
+      "requests": [
+        {
+          "url": "https://www.berlin.de/ba-reinickendorf/aktuelles/pressemitteilungen/2026/pressemitteilung.1717204.php",
+          "sha256": "b748f9258ae663ca240611d9f4e05d80ee8a9af20b678cfd671eb0cb060377c1"
+        },
+        {
+          "url": "https://www.berlin.de/ba-tempelhof-schoeneberg/aktuelles/pressemitteilungen/2025/pressemitteilung.1609804.php",
+          "sha256": "76563738de2c58dd16cabb4966766e642c73604a1e54c20b2806ed96df45832b"
+        }
+      ]
     },
     {
       "source_id": "ba-neukoelln",
       "status": "partial",
-      "checked_at": "2026-12-17T15:08:56.999248+00:00",
+      "checked_at": "2026-12-18T15:04:19.777229+00:00",
       "errors": [
         {
           "url": "https://www.berlin.de/kunst-und-kultur-neukoelln/foerderung/",
@@ -383,7 +405,7 @@
     {
       "source_id": "ba-pankow",
       "status": "partial",
-      "checked_at": "2026-12-17T15:08:56.999248+00:00",
+      "checked_at": "2026-12-18T15:04:19.777229+00:00",
       "errors": [
         {
           "url": "https://www.berlin.de/kunst-und-kultur-pankow/foerderung/",
@@ -410,30 +432,27 @@
     },
     {
       "source_id": "ba-reinickendorf",
-      "status": "partial",
-      "checked_at": "2026-12-17T15:08:56.999248+00:00",
-      "errors": [
-        {
-          "url": "https://www.berlin.de/ba-reinickendorf/aktuelles/pressemitteilungen/2026/pressemitteilung.1717204.php",
-          "error": "HTTPError: HTTP Error 403: Forbidden"
-        },
-        {
-          "error": "本次官方補助索引未辨識到可解析公告；不代表沒有徵件，須人工核對"
-        }
-      ],
-      "records": 0,
+      "status": "success",
+      "checked_at": "2026-12-18T15:04:19.777229+00:00",
+      "errors": [],
+      "records": 1,
       "scope": "由區公所官方連結核對的文化補助專用入口，最多2個索引及2個指定方案頁；未完整核實不標開放",
       "culture_indexes": [],
       "programme_pages": [
         "https://www.berlin.de/ba-reinickendorf/aktuelles/pressemitteilungen/2026/pressemitteilung.1717204.php"
       ],
-      "requests": [],
-      "last_success_at": "2026-12-13T00:11:53.543234+00:00"
+      "requests": [
+        {
+          "url": "https://www.berlin.de/ba-reinickendorf/aktuelles/pressemitteilungen/2026/pressemitteilung.1717204.php",
+          "sha256": "b748f9258ae663ca240611d9f4e05d80ee8a9af20b678cfd671eb0cb060377c1"
+        }
+      ],
+      "last_success_at": "2026-12-18T15:04:19.777229+00:00"
     },
     {
       "source_id": "ba-spandau",
       "status": "partial",
-      "checked_at": "2026-12-17T15:08:56.999248+00:00",
+      "checked_at": "2026-12-18T15:04:19.777229+00:00",
       "errors": [
         {
           "url": "https://www.berlin.de/ba-spandau/politik-und-verwaltung/aemter/amt-fuer-weiterbildung-und-kultur/artikel.292929.php",
@@ -455,33 +474,35 @@
     {
       "source_id": "ba-steglitz-zehlendorf",
       "status": "failed",
-      "checked_at": "2026-12-17T15:08:56.999248+00:00",
+      "checked_at": "2026-12-18T15:04:19.777229+00:00",
       "last_success_at": "2026-12-13T23:51:35.669523+00:00",
       "errors": [
         {
           "error": "HTTPError: HTTP Error 403: Forbidden"
         }
       ],
-      "requests": []
+      "requests": [
+        {
+          "url": "https://www.berlin.de/ba-reinickendorf/aktuelles/pressemitteilungen/2026/pressemitteilung.1717204.php",
+          "sha256": "b748f9258ae663ca240611d9f4e05d80ee8a9af20b678cfd671eb0cb060377c1"
+        },
+        {
+          "url": "https://www.berlin.de/ba-tempelhof-schoeneberg/aktuelles/pressemitteilungen/2025/pressemitteilung.1609804.php",
+          "sha256": "76563738de2c58dd16cabb4966766e642c73604a1e54c20b2806ed96df45832b"
+        }
+      ]
     },
     {
       "source_id": "ba-tempelhof-schoeneberg",
       "status": "partial",
-      "checked_at": "2026-12-17T15:08:56.999248+00:00",
+      "checked_at": "2026-12-18T15:04:19.777229+00:00",
       "errors": [
         {
           "url": "https://www.berlin.de/ba-tempelhof-schoeneberg/politik-und-verwaltung/aemter/amt-fuer-weiterbildung-und-kultur/kunst-und-kultur/dezentrale-kulturarbeit/",
           "error": "HTTPError: HTTP Error 403: Forbidden"
-        },
-        {
-          "url": "https://www.berlin.de/ba-tempelhof-schoeneberg/aktuelles/pressemitteilungen/2025/pressemitteilung.1609804.php",
-          "error": "HTTPError: HTTP Error 403: Forbidden"
-        },
-        {
-          "error": "本次官方補助索引未辨識到可解析公告；不代表沒有徵件，須人工核對"
         }
       ],
-      "records": 0,
+      "records": 1,
       "scope": "由區公所官方連結核對的文化補助專用入口，最多2個索引及2個指定方案頁；未完整核實不標開放",
       "culture_indexes": [
         "https://www.berlin.de/ba-tempelhof-schoeneberg/politik-und-verwaltung/aemter/amt-fuer-weiterbildung-und-kultur/kunst-und-kultur/dezentrale-kulturarbeit/"
@@ -489,25 +510,39 @@
       "programme_pages": [
         "https://www.berlin.de/ba-tempelhof-schoeneberg/aktuelles/pressemitteilungen/2025/pressemitteilung.1609804.php"
       ],
-      "requests": [],
+      "requests": [
+        {
+          "url": "https://www.berlin.de/ba-tempelhof-schoeneberg/aktuelles/pressemitteilungen/2025/pressemitteilung.1609804.php",
+          "sha256": "76563738de2c58dd16cabb4966766e642c73604a1e54c20b2806ed96df45832b"
+        }
+      ],
       "last_success_at": "2026-12-13T23:51:35.669523+00:00"
     },
     {
       "source_id": "ba-treptow-koepenick",
       "status": "failed",
-      "checked_at": "2026-12-17T15:08:56.999248+00:00",
+      "checked_at": "2026-12-18T15:04:19.777229+00:00",
       "last_success_at": "2026-12-13T23:51:35.669523+00:00",
       "errors": [
         {
           "error": "HTTPError: HTTP Error 403: Forbidden"
         }
       ],
-      "requests": []
+      "requests": [
+        {
+          "url": "https://www.berlin.de/ba-reinickendorf/aktuelles/pressemitteilungen/2026/pressemitteilung.1717204.php",
+          "sha256": "b748f9258ae663ca240611d9f4e05d80ee8a9af20b678cfd671eb0cb060377c1"
+        },
+        {
+          "url": "https://www.berlin.de/ba-tempelhof-schoeneberg/aktuelles/pressemitteilungen/2025/pressemitteilung.1609804.php",
+          "sha256": "76563738de2c58dd16cabb4966766e642c73604a1e54c20b2806ed96df45832b"
+        }
+      ]
     },
     {
       "source_id": "kunstfonds",
       "status": "success",
-      "checked_at": "2026-12-17T15:08:56.999248+00:00",
+      "checked_at": "2026-12-18T15:04:19.777229+00:00",
       "errors": [],
       "records": 1,
       "scope": "官方單一方案文字；本期完整申請日期未經專用解析器驗證，一律待人工核實",
@@ -517,42 +552,42 @@
           "sha256": "53585163958328ddafc9acd5b468a16eb6590a266f1335686de51e6a6bb3dc53"
         }
       ],
-      "last_success_at": "2026-12-17T15:08:56.999248+00:00"
+      "last_success_at": "2026-12-18T15:04:19.777229+00:00"
     },
     {
       "source_id": "kulturstiftung-bund",
       "status": "success",
-      "checked_at": "2026-12-17T15:08:56.999248+00:00",
+      "checked_at": "2026-12-18T15:04:19.777229+00:00",
       "errors": [],
       "records": 1,
       "scope": "官方單一方案文字；本期完整申請日期未經專用解析器驗證，一律待人工核實",
       "requests": [
         {
           "url": "https://www.kulturstiftung-des-bundes.de/de/themen_foerderschwerpunkte/allgemeine_projektfoerderung.html",
-          "sha256": "7e20afc61c4a4b921c640ac819a852c95df4dbdf11d818c53a0d59e3aa4ce1ba"
+          "sha256": "150646179a66cb2e8fcf85435197dbd2d253d1037d1925fa1ef846b8e5e70c44"
         }
       ],
-      "last_success_at": "2026-12-17T15:08:56.999248+00:00"
+      "last_success_at": "2026-12-18T15:04:19.777229+00:00"
     },
     {
       "source_id": "culture-moves-europe",
       "status": "success",
-      "checked_at": "2026-12-17T15:08:56.999248+00:00",
+      "checked_at": "2026-12-18T15:04:19.777229+00:00",
       "errors": [],
       "records": 1,
       "scope": "歐盟官方本期 semantic call component 與明確年度的 monthly timeline；不將月生活費／日生活費當總額",
       "requests": [
         {
           "url": "https://culture.ec.europa.eu/it/culture-moves-europe/call-for-individual-mobility",
-          "sha256": "3992a24cfd302f7a0d1865d2d2ca25ab446465db774b2b7367393afc65041f08"
+          "sha256": "ad2928a1ca626610f55554c571fb14dd19759ef0aa2a662c116dc48aabb323c8"
         }
       ],
-      "last_success_at": "2026-12-17T15:08:56.999248+00:00"
+      "last_success_at": "2026-12-18T15:04:19.777229+00:00"
     },
     {
       "source_id": "hong-foundation",
       "status": "success",
-      "checked_at": "2026-12-17T15:08:56.999248+00:00",
+      "checked_at": "2026-12-18T15:04:19.777229+00:00",
       "errors": [],
       "records": 3,
       "scope": "已知藝術支持方案，或最新一頁消息標題；提名制及活動參加不當成開放補助",
@@ -562,7 +597,7 @@
       "requests": [
         {
           "url": "https://www.hongfoundation.org.tw/",
-          "sha256": "d0b10e2305f84bbd903bddf89c1ffca20bd28ca840ddb0dc0aa6a0eec39bd798"
+          "sha256": "b66d1c2deb435369327b9e18b7e9f881d965920b9394819b5691d0c55080bde3"
         },
         {
           "url": "https://www.hongfoundation.org.tw/question-project",
@@ -577,12 +612,12 @@
           "sha256": "9e948d797e30fdb09ea68a749d421ab618be17c97c81ec049441b34f7dbe4d72"
         }
       ],
-      "last_success_at": "2026-12-17T15:08:56.999248+00:00"
+      "last_success_at": "2026-12-18T15:04:19.777229+00:00"
     },
     {
       "source_id": "taishin-art",
       "status": "success",
-      "checked_at": "2026-12-17T15:08:56.999248+00:00",
+      "checked_at": "2026-12-18T15:04:19.777229+00:00",
       "errors": [],
       "records": 0,
       "scope": "已知藝術支持方案，或最新一頁消息標題；提名制及活動參加不當成開放補助",
@@ -592,60 +627,60 @@
       "requests": [
         {
           "url": "https://www.taishinart.org.tw/news.html",
-          "sha256": "13bcde5a298ffd8535618e5fcb7ec63fa51ee9c8449e0f7aa0cebfd4b272a9ef"
+          "sha256": "5660d53f9e959bff01a9b24fded5d3b42bc89f409181aa65ff6b13d92fc18d51"
         }
       ],
-      "last_success_at": "2026-12-17T15:08:56.999248+00:00"
+      "last_success_at": "2026-12-18T15:04:19.777229+00:00"
     },
     {
       "source_id": "sam-residency",
       "status": "success",
-      "checked_at": "2026-12-17T15:08:56.999248+00:00",
+      "checked_at": "2026-12-18T15:04:19.777229+00:00",
       "errors": [],
       "records": 1,
       "scope": "專用官方駐村條款核對；全球地域不設限制；分開查資助、國籍、居住與柏林出發。",
       "requests": [
         {
           "url": "https://www.singaporeartmuseum.sg/residencies/about",
-          "sha256": "c21e3141970b3ff85b8e9c1cdf0901e48c3204c2b6a510d4779c119dfb4cf822"
+          "sha256": "e79411b8d9c813d1b87fedc95ad0151e7e085bf2f117e82181ddb40f1a52c1ae"
         }
       ],
-      "last_success_at": "2026-12-17T15:08:56.999248+00:00"
+      "last_success_at": "2026-12-18T15:04:19.777229+00:00"
     },
     {
       "source_id": "esplanade-residency",
       "status": "success",
-      "checked_at": "2026-12-17T15:08:56.999248+00:00",
+      "checked_at": "2026-12-18T15:04:19.777229+00:00",
       "errors": [],
       "records": 1,
       "scope": "專用官方駐村條款核對；全球地域不設限制；分開查資助、國籍、居住與柏林出發。",
       "requests": [
         {
           "url": "https://www.esplanade.com/learn/creative-development/mentorships-and-artist-development/artist-development-platforms/contemporary-performing-arts-research-residency",
-          "sha256": "6d729648db5d66a8d3d9517e5fb296c667b6ad280e8ce43399e3f5bb577c49a6"
+          "sha256": "5d17e23d9dce9b8b8cf75fa5a9585fe196b6d636a17db050ff2c344500f23f27"
         }
       ],
-      "last_success_at": "2026-12-17T15:08:56.999248+00:00"
+      "last_success_at": "2026-12-18T15:04:19.777229+00:00"
     },
     {
       "source_id": "headlands-air",
       "status": "success",
-      "checked_at": "2026-12-17T15:08:56.999248+00:00",
+      "checked_at": "2026-12-18T15:04:19.777229+00:00",
       "errors": [],
       "records": 1,
       "scope": "專用官方駐村條款核對；全球地域不設限制；分開查資助、國籍、居住與柏林出發。",
       "requests": [
         {
           "url": "https://www.headlands.org/programs/",
-          "sha256": "d5f4b10228460f42341e6e44b0ddf065012c1fe8eaa67d3eef0b49657a77599f"
+          "sha256": "9558e6324747d320a8e8f87b361b5aa47a3ff5ffb11a1e971a48b5a09002ffc0"
         }
       ],
-      "last_success_at": "2026-12-17T15:08:56.999248+00:00"
+      "last_success_at": "2026-12-18T15:04:19.777229+00:00"
     },
     {
       "source_id": "bemis-air",
       "status": "success",
-      "checked_at": "2026-12-17T15:08:56.999248+00:00",
+      "checked_at": "2026-12-18T15:04:19.777229+00:00",
       "errors": [],
       "records": 0,
       "scope": "已讀取官方方案；尚未證實柏林申請者可取得實質支持，因此不收錄於有資助清單。",
@@ -653,34 +688,34 @@
       "requests": [
         {
           "url": "https://www.bemiscenter.org/residency/artists-in-residence",
-          "sha256": "909d757f2378857d96e7af5f8fb6281672db3b923416d5d2777f54239a0d5a3e"
+          "sha256": "e942ebb943d785f5134144448093d4a0cc6e24ee38919b2f104169a83d527ec5"
         }
       ],
-      "last_success_at": "2026-12-17T15:08:56.999248+00:00"
+      "last_success_at": "2026-12-18T15:04:19.777229+00:00"
     },
     {
       "source_id": "bundanon-air",
       "status": "success",
-      "checked_at": "2026-12-17T15:08:56.999248+00:00",
+      "checked_at": "2026-12-18T15:04:19.777229+00:00",
       "errors": [],
       "records": 1,
       "scope": "專用官方駐村條款核對；全球地域不設限制；分開查資助、國籍、居住與柏林出發。",
       "requests": [
         {
           "url": "https://www.bundanon.com.au/residencies/apply/frequently-asked-questions/",
-          "sha256": "348fab3f3d77b822eb60b700deff5cee4984ddaf8f0d3ee84ad4d74b629dc932"
+          "sha256": "d4ae48143b00b271ca933920da8f5f03c13f120ee017f6d6fe9db30243d793f0"
         },
         {
           "url": "https://www.bundanon.com.au/residencies/apply/",
-          "sha256": "dbc4eae42f7cb5852a96cbea9c85d7dc11d07ab9c379ccd5f41123a762e3793b"
+          "sha256": "f6e24f1a1cf50aaeca09669ff4251c76ec1b444174929d27cd14b9e293b80192"
         }
       ],
-      "last_success_at": "2026-12-17T15:08:56.999248+00:00"
+      "last_success_at": "2026-12-18T15:04:19.777229+00:00"
     },
     {
       "source_id": "gas-fellowship-2025",
       "status": "success",
-      "checked_at": "2026-12-17T15:08:56.999248+00:00",
+      "checked_at": "2026-12-18T15:04:19.777229+00:00",
       "errors": [],
       "records": 1,
       "scope": "專用官方駐村條款核對；全球地域不設限制；分開查資助、國籍、居住與柏林出發。",
@@ -690,12 +725,12 @@
           "sha256": "0f25ccb28ac649a6f0f4c844939743fadd4e5ecf8f2830486eb8a493418be3a9"
         }
       ],
-      "last_success_at": "2026-12-17T15:08:56.999248+00:00"
+      "last_success_at": "2026-12-18T15:04:19.777229+00:00"
     },
     {
       "source_id": "arcus-funded-air",
       "status": "success",
-      "checked_at": "2026-12-17T15:08:56.999248+00:00",
+      "checked_at": "2026-12-18T15:04:19.777229+00:00",
       "errors": [],
       "records": 1,
       "scope": "專用官方駐村條款核對；全球地域不設限制；分開查資助、國籍、居住與柏林出發。",
@@ -705,12 +740,12 @@
           "sha256": "b1c8d9c425532214468489b3e3872a93ee941e3c1dfce2a84a9d012be5b6402e"
         }
       ],
-      "last_success_at": "2026-12-17T15:08:56.999248+00:00"
+      "last_success_at": "2026-12-18T15:04:19.777229+00:00"
     },
     {
       "source_id": "tokas-international",
       "status": "success",
-      "checked_at": "2026-12-17T15:08:56.999248+00:00",
+      "checked_at": "2026-12-18T15:04:19.777229+00:00",
       "errors": [],
       "records": 1,
       "scope": "專用官方駐村條款核對；全球地域不設限制；分開查資助、國籍、居住與柏林出發。",
@@ -720,7 +755,7 @@
           "sha256": "ef8cfb33d3604ce806a5cc8ffe205b238da837a510bfccc51e5859ecc0de0e64"
         }
       ],
-      "last_success_at": "2026-12-17T15:08:56.999248+00:00"
+      "last_success_at": "2026-12-18T15:04:19.777229+00:00"
     }
   ]
 }
