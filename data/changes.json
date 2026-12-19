@@ -4222,6 +4222,30 @@
       "old_value": "upcoming",
       "new_value": "open",
       "url": "https://www.ncafroc.org.tw/founding_detail.html?sid=46"
+    },
+    {
+      "opportunity_id": "berlin-kultur-7353997f2189b3f08fd0",
+      "at": "2026-12-19T14:15:53.443212+00:00",
+      "field": "eligibility",
+      "old_value": "Antragsberechtigt sind juristische und natürliche Personen (Einzelpersonen, Vereine, GbR wie z. B. Künstler*innengruppen u. ä.).",
+      "new_value": "Antragsberechtigt sind juristische und natürliche Personen (Einzelpersonen, Vereine, GbRs wie z. B. Künstler*innen-/Kurator*innengruppen u. ä.).",
+      "url": "https://www.berlin.de/sen/kultur/foerderung/foerderprogramme/bildende-kunst/artikel.836301.php"
+    },
+    {
+      "opportunity_id": "berlin-kultur-7353997f2189b3f08fd0",
+      "at": "2026-12-19T14:15:53.443212+00:00",
+      "field": "cash_support",
+      "old_value": "Die Laufzeit der Förderung beträgt zwei Jahre. Es können maximal 50.000,00 € pro Jahr beantragt werden.",
+      "new_value": "Die Laufzeit der Förderung beträgt zwei Jahre (2028 und 2029). Es können maximal 50.000,00 € pro Jahr beantragt werden.",
+      "url": "https://www.berlin.de/sen/kultur/foerderung/foerderprogramme/bildende-kunst/artikel.836301.php"
+    },
+    {
+      "opportunity_id": "ba-pankow-9b56edde456433350c6a",
+      "at": "2026-12-19T14:15:53.443212+00:00",
+      "field": "cash_support",
+      "old_value": "Sie können maximal 5.000 € Förderung beantragen. Insgesamt gibt es in Pankow pro Haushaltsjahr 45.000€. Sie können die Förderung für Honorare, Personal-Kosten und Sach-Kosten verwenden.",
+      "new_value": "Sie können maximal 5.000 € Förderung beantragen. Insgesamt gibt es in Pankow pro Haushaltsjahr 40.000 €. Sie können die Förderung für Honorare, Personal-Kosten und Sach-Kosten verwenden.",
+      "url": "https://www.berlin.de/kunst-und-kultur-pankow/foerderung/projektfonds-kult-bildung/antragstellung-foerdersaeule-3-pankow/"
     }
   ]
 }
