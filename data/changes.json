@@ -4246,6 +4246,14 @@
       "old_value": "Sie können maximal 5.000 € Förderung beantragen. Insgesamt gibt es in Pankow pro Haushaltsjahr 45.000€. Sie können die Förderung für Honorare, Personal-Kosten und Sach-Kosten verwenden.",
       "new_value": "Sie können maximal 5.000 € Förderung beantragen. Insgesamt gibt es in Pankow pro Haushaltsjahr 40.000 €. Sie können die Förderung für Honorare, Personal-Kosten und Sach-Kosten verwenden.",
       "url": "https://www.berlin.de/kunst-und-kultur-pankow/foerderung/projektfonds-kult-bildung/antragstellung-foerdersaeule-3-pankow/"
+    },
+    {
+      "opportunity_id": "ba-friedrichshain-kreuzberg-5ddda8f7806c5fbbdbc0",
+      "at": "2026-12-23T15:50:17.872743+00:00",
+      "field": "new_announcement",
+      "old_value": null,
+      "new_value": "Projektfonds \"Kultur zum 1. Mai !\" 2026",
+      "url": "https://kultur-friedrichshain-kreuzberg.de/foerderfonds/projektfonds-kultur-zum-1-mai-2026/"
     }
   ]
 }
