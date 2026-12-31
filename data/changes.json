@@ -4254,6 +4254,46 @@
       "old_value": null,
       "new_value": "Projektfonds \"Kultur zum 1. Mai !\" 2026",
       "url": "https://kultur-friedrichshain-kreuzberg.de/foerderfonds/projektfonds-kultur-zum-1-mai-2026/"
+    },
+    {
+      "opportunity_id": "ncaf-5567e9feca5e5a47a3a8",
+      "at": "2026-12-31T16:28:19.868384+00:00",
+      "field": "status",
+      "old_value": "upcoming",
+      "new_value": "open",
+      "url": "https://www.ncafroc.org.tw/founding_detail.html?sid=22"
+    },
+    {
+      "opportunity_id": "ncaf-a1a337d3bee307c7998d",
+      "at": "2026-12-31T16:28:19.868384+00:00",
+      "field": "status",
+      "old_value": "upcoming",
+      "new_value": "open",
+      "url": "https://www.ncafroc.org.tw/founding_detail.html?sid=55"
+    },
+    {
+      "opportunity_id": "ncaf-b4da77dbe48a26d7de17",
+      "at": "2026-12-31T16:28:19.868384+00:00",
+      "field": "status",
+      "old_value": "upcoming",
+      "new_value": "open",
+      "url": "https://www.ncafroc.org.tw/founding_detail.html?sid=69"
+    },
+    {
+      "opportunity_id": "ncaf-9092672819010f98925b",
+      "at": "2026-12-31T16:28:19.868384+00:00",
+      "field": "eligibility",
+      "old_value": "待人工核實",
+      "new_value": "待人工核實：請閱讀官方辦法",
+      "url": "https://www.ncafroc.org.tw/news_detail.html?sid=878"
+    },
+    {
+      "opportunity_id": "ncaf-9092672819010f98925b",
+      "at": "2026-12-31T16:28:19.868384+00:00",
+      "field": "cash_support",
+      "old_value": "待人工核實；未推定補助額度",
+      "new_value": "待人工核實：請閱讀官方辦法",
+      "url": "https://www.ncafroc.org.tw/news_detail.html?sid=878"
     }
   ]
 }
